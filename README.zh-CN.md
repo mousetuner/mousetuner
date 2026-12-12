@@ -18,7 +18,8 @@
 - **平滑滚动。** 把滚轮的离散跳动换成像素级的惯性滚动。触控板与妙控鼠标原样通过，不受影响。
 - **滚动方向反转。** 单独翻转滚轮方向，不受系统「自然滚动」牵连，鼠标和触控板不必再保持一致。
 - **滚动曲线编辑器。** 调步长、加速、加速窗口、时长与衰减，拖动的同时就能感觉到变化。
-- **按键映射。** 触发可以是单击、双击、长按、四方向拖拽、两键同按，或者按住某键再滚动。动作可以是发送快捷键、执行系统动作、打开应用或网址，也可以运行脚本。
+- **按键映射。** 触发可以是单击、双击、长按、四方向拖拽、两键同按、按住某键再滚动，或者自己画的鼠标手势。动作可以是发送快捷键、执行系统动作、打开应用或网址，也可以运行脚本。
+- **鼠标手势。** 按住一颗键画一个形状，松开就执行对应的动作。画一遍就录好了；起点和方向算数，大小和位置不算。一颗键可以录好几个手势。在 [mousetuner.com](https://mousetuner.com) 首页可以先画着试试。
 - **修饰键按住。** 按住鼠标键就等于按住 Fn 这类修饰键，松开即松开。按住说话的语音输入，硬件这一半就是它。
 - **按住拖动画布。** 按住某键期间把指针位移换算成滚动，像地图或画布里的抓手工具。
 - **按应用覆盖。** 滚动曲线与按键映射可以随前台应用变化。
@@ -66,7 +67,7 @@ macOS 15 及以上。通用二进制，Apple 芯片与 Intel 都支持。
 
 ## 安装
 
-下载 [MouseTuner.dmg](https://github.com/mousetuner/mousetuner/releases/latest/download/MouseTuner.dmg)——Developer ID 签名并经过公证，不到 4 MB——或者用 Homebrew：
+下载 [MouseTuner.dmg](https://github.com/mousetuner/mousetuner/releases/latest/download/MouseTuner.dmg)——Developer ID 签名并经过公证，不到 5 MB——或者用 Homebrew：
 
 ```
 brew install --cask mousetuner/tap/mousetuner

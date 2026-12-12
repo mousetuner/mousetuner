@@ -18,7 +18,8 @@ The Scrolling panel: the Scroll Curve, its five parameters, and a preview that r
 - **Smooth scrolling.** Replaces the discrete steps of a wheel mouse with pixel-level inertial scrolling. Trackpads and the Magic Mouse pass through untouched.
 - **Scroll inversion.** Flips wheel direction on its own, independently of the system's natural scrolling, so a mouse and a trackpad no longer have to agree.
 - **Scroll curve editor.** Tune step, acceleration, acceleration window, duration and decay, and feel the change as you drag.
-- **Button mapping.** A trigger can be a click, a double click, a long press, a four-way drag, a chord of two buttons, or hold plus scroll. An action can send a keyboard shortcut, run a system action, open an app or a URL, or run a script.
+- **Button mapping.** A trigger can be a click, a double click, a long press, a four-way drag, a chord of two buttons, hold plus scroll, or a mouse gesture you draw yourself. An action can send a keyboard shortcut, run a system action, open an app or a URL, or run a script.
+- **Mouse gestures.** Hold a button, draw a shape and let go, and its action runs. Record a gesture by drawing it once; where it starts and which way it goes matter, size and position do not. One button can hold several. There is one to try on [mousetuner.com](https://mousetuner.com).
 - **Modifier hold.** Hold a mouse button to hold a modifier key such as Fn, and release it on button up. This is the hardware half of push-to-talk dictation.
 - **Pan while held.** Turn pointer movement into scrolling while a button is down, the way a hand tool works in a map or a canvas.
 - **Per-app overrides.** Scroll curves and button mappings can change with the frontmost app.
@@ -64,7 +65,7 @@ macOS 15 or later. Universal binary for Apple silicon and Intel.
 
 ## Install
 
-Download [MouseTuner.dmg](https://github.com/mousetuner/mousetuner/releases/latest/download/MouseTuner.dmg) — signed with a Developer ID and notarized, under 4 MB — or install it with Homebrew:
+Download [MouseTuner.dmg](https://github.com/mousetuner/mousetuner/releases/latest/download/MouseTuner.dmg) — signed with a Developer ID and notarized, under 5 MB — or install it with Homebrew:
 
 ```
 brew install --cask mousetuner/tap/mousetuner
